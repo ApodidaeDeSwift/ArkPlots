@@ -1,12 +1,12 @@
 # **更新公告**
 
-## **Ver26.10.28.11**
+## **Ver26.12.16.11**
 
-- 增加了首次登场角色的查看和搜索。
+- 增加了新的sidestory“时间啊，向前！”、“星星不愿入睡”等内容。
 - 增加了快速跳转到 PRTS 进行剧情阅读的功能。
 - 进行了一轮代码审查，修复了部分已知问题（感谢舟友们的支持）。
-- 更新了《王权金币》漫画的内容。
-- 修复了自动更新的异常问题。
+- 尝试加入Android移动端
+- 添加了日语的i18n
 
 ## **后续准备更新**
 
@@ -21,12 +21,10 @@
 - 现阶段部分剧情线的订正（开发者本人也并非看过所有剧情，这些前置线索是基于我个人的理解编排的，如有错漏，还请指出，谢谢！）
 
 ## **Ver26.10.28.11**
-
-- Added the ability to view and search for characters' first appearances.
-- Added a feature for quickly jumping to PRTS for story reading.
-- Conducted a round of code review and fixed some known issues (thanks to our community members for their support).
-- Updated new manga
-- Fixed errors on auto update
+- Added new sidestories such as "Time, Forward!" and "Stars Don't Sleep" 
+- Added a feature to quickly jump to PRTS for story reading. 
+- Conducted a round of code review and fixed some known issues (thanks for the support from players). 
+- Tried adding support for Android mobile.
 
 ## **Upcoming Updates**
 

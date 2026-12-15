@@ -50,6 +50,7 @@ const COMIC_ID: Record<string, string> = {
   '塞茜莉亚的安魂寻旅': '8908',
   '序言组曲：旧创': '0695',
   '一起吃个饭吧': '6252',
+  '序言组曲：火与路': '3114',
 }
 
 /** Bilibili episode that opens the series. Checked live. */
@@ -57,10 +58,11 @@ const ANIME_URL: Record<string, string> = {
   '61': 'https://www.bilibili.com/bangumi/play/ep706350',
   '79': 'https://www.bilibili.com/bangumi/play/ep789545',
   '108': 'https://www.bilibili.com/bangumi/play/ep1697091',
+  '138': 'https://www.bilibili.com/video/BV1m9HG6gE4g',
 }
 
 /** Room heading exists, but the story text lives on the activity page. */
-const ACTIVITY_PAGE = new Set(['落叶逐火', '泰拉饭', '泡影苍霆', '好久不见'])
+const ACTIVITY_PAGE = new Set(['落叶逐火', '泰拉饭', '泡影苍霆', '好久不见', '星星不愿入睡'])
 
 /** Plot name → HTML id on 情报处理室 when they differ. */
 const ROOM_ALIAS: Record<string, string> = {

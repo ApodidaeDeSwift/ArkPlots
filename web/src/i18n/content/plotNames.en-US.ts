@@ -141,4 +141,8 @@ export const plotNamesEnUS: Record<string, string> = {
   '135': "Interactive Exhibition", // 奇象巡展
   '136': "Sur le lac lune vivante", // 月行水上
   '137': "Yet Another Wave", // 昨日海
+  '138': "Rhodes Island Academy", // 罗德岛学院
+  '139': "Prelude Suite: Fire and Path", // 序言组曲：火与路
+  '140': "Time, Forward!", // 时间啊，向前！
+  '141': "Stars Don't Sleep", // 星星不愿入睡
 }

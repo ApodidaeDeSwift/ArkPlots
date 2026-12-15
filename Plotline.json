@@ -8456,6 +8456,184 @@
         }
       ],
       "chapter": "自海渊的一瞥"
+    },
+    {
+      "id": 138,
+      "name": "罗德岛学院",
+      "class": "anime",
+      "plot_stage": 4,
+      "date": "2026-10-25",
+      "country": [],
+      "description": "医生，明天学校见！\n罗德岛本舰化作课堂，干员们迎来早八与逃课日常。",
+      "new_operator": [],
+      "related_plot": [
+        "游戏外剧情"
+      ],
+      "related_power": [
+        "罗德岛"
+      ],
+      "necessary_plot": [],
+      "optional_plot": [],
+      "Videos": [
+        {
+          "name": "【《罗德岛学院》PV】",
+          "url": "https://www.bilibili.com/video/BV1RbHK6AEei"
+        },
+        {
+          "name": "【《罗德岛学院》——早八！】",
+          "url": "https://www.bilibili.com/video/BV1m9HG6gE4g"
+        }
+      ],
+      "chapter": ""
+    },
+    {
+      "id": 139,
+      "name": "序言组曲：火与路",
+      "class": "manga",
+      "plot_stage": 4,
+      "date": "2026-10-30",
+      "country": [
+        "乌萨斯"
+      ],
+      "description": "烈焰融雪，浴火前行。",
+      "new_operator": [],
+      "related_plot": [
+        "游戏外剧情"
+      ],
+      "related_power": [
+        "整合运动"
+      ],
+      "necessary_plot": [
+        {
+          "id": 23,
+          "reason": "塔露拉、陈、九与阿丽娜的必要背景在怒号光明中展开",
+          "reason_en": "Required background for Talulah, Ch'en, Nine, and Alina is revealed in Episode 08: Roaring Flare"
+        }
+      ],
+      "optional_plot": [],
+      "Videos": [],
+      "chapter": ""
+    },
+    {
+      "id": 140,
+      "name": "时间啊，向前！",
+      "class": "sidestory",
+      "plot_stage": 5,
+      "date": "2026-11-01",
+      "country": [
+        "乌萨斯"
+      ],
+      "description": "在春天到来前，我将自己埋入土里。\n听醋栗萌芽，花楸的果实坠地。\n我数着，一、二、三、四……多么安静、多么贫瘠。\n离家的士兵，唱着从未听过的歌儿来临。\n他从树上摘走鲜红的一枝，说它诚实，说它美丽。\n而后年轻的脚步远去，仿佛地下有河流淌，经年不息。\n它说：时间啊，我听见你。\n已逝去的存在，不会被忘记。",
+      "new_operator": [
+        "塔露拉",
+        "冻河",
+        "奥尔佳",
+        "国度"
+      ],
+      "related_plot": [
+        "感谢庆典",
+        "整合运动"
+      ],
+      "related_power": [
+        "整合运动",
+        "罗德岛",
+        "乌萨斯学生自治团"
+      ],
+      "necessary_plot": [
+        {
+          "id": 126,
+          "reason": "该故事承接「人们，我们」乌萨斯学生线",
+          "reason_en": "This story continues the Ursus student arc from People, a People"
+        },
+        {
+          "id": 128,
+          "reason": "该故事承接相变临界中的乌萨斯皇权与圣骏堡背景",
+          "reason_en": "This story continues Ursus imperial and Saint-Petersburg background from Critical Phase Transition"
+        }
+      ],
+      "optional_plot": [
+        {
+          "id": 139,
+          "reason": "序言组曲：火与路补充塔露拉早年往事",
+          "reason_en": "Prelude Suite: Fire and Path supplements Talulah's early years"
+        }
+      ],
+      "Videos": [
+        {
+          "name": "【《明日方舟》SideStory「时间啊，向前！」活动先导PV】",
+          "url": "https://www.bilibili.com/video/BV1PmHP6VEcv"
+        },
+        {
+          "name": "【《明日方舟》2026「感谢庆典」活动宣传PV】",
+          "url": "https://www.bilibili.com/video/BV1fjHP6eECY"
+        },
+        {
+          "name": "【《明日方舟》限定干员「塔露拉」前瞻PV】",
+          "url": "https://www.bilibili.com/video/BV1eZsX66EfW"
+        }
+      ],
+      "chapter": "燎原"
+    },
+    {
+      "id": 141,
+      "name": "星星不愿入睡",
+      "class": "sidestory",
+      "plot_stage": 5,
+      "date": "2026-12-02",
+      "country": [
+        "维多利亚"
+      ],
+      "description": "古老的帝国翻开新的篇章，\n人们拾起旧日的碎片，重绘生活的轮廓。\n他们行色匆匆，以至于对近在咫尺的秘密一无所觉。\n嘘！别被发现了，悄悄从窗口翻出去吧。\n只有在万籁俱寂时，通往另一片天地的大门才会开启。\n那时千万亿束星光会从梦中溜进现实，\n洒满伦蒂尼姆的每一个角落。",
+      "new_operator": [
+        "莫菲丝",
+        "罗兰",
+        "初旬"
+      ],
+      "related_plot": [],
+      "related_power": [
+        "梦城堡",
+        "罗德岛"
+      ],
+      "necessary_plot": [
+        {
+          "id": 115,
+          "reason": "莫菲丝在无忧梦呓中有首次出场",
+          "reason_en": "Morpheus first appears in Somniloquium Serenum"
+        },
+        {
+          "id": 96,
+          "reason": "该故事发生在战后伦蒂尼姆，维娜与城市重建背景在追迹日落以西中展开",
+          "reason_en": "This story is set in postwar Londinium; Vina and the city's reconstruction background are established in Ending a Grand Overture"
+        },
+        {
+          "id": 25,
+          "reason": "梦城堡与爱丽丝的必要背景在此地之外中首次登场",
+          "reason_en": "Required Dream Castle and Iris background first appears in Beyond Here"
+        }
+      ],
+      "optional_plot": [
+        {
+          "id": 103,
+          "reason": "战后维多利亚局势在我们明日见中有补充",
+          "reason_en": "Postwar Victoria context is further supplemented in See You Soon"
+        },
+        {
+          "id": 33,
+          "reason": "该故事部分势力在灯火序曲被提及",
+          "reason_en": "Some factions in this story are mentioned in Preluding Lights"
+        }
+      ],
+      "Videos": [
+        {
+          "name": "【《明日方舟》SideStory「星星不愿入睡」活动宣传PV】",
+          "url": "https://www.bilibili.com/video/BV19k1Jz5Ea8"
+        },
+        {
+          "name": "【《明日方舟》干员「莫菲丝」技能展示PV】",
+          "url": "https://www.bilibili.com/video/BV1wJ1SzkESP"
+        }
+      ],
+      "chapter": "方舟"
     }
   ]
 }
